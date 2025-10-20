@@ -1,0 +1,42 @@
+.logo{
+    height: 20px;
+   width: auto;
+}
+
+
+
+.inicio{
+    height: 100vh;
+    background-image: url("../image/portada.jpg");
+    background-size: cover;
+}
+
+
+
+ footer{
+             background-color: rgb(109, 199, 192);
+                text-align: center;
+                color: aliceblue;
+                padding: 10px;
+        }
+
+.containerdoc img{
+    height: 200px;
+    width: auto;
+    
+}
+
+
+.tarjetas{
+
+      height: 100vh;
+    background-image: url("../image/background1.jpg");
+    
+
+}
+
+.apartados{
+    background-image: url("../image/background2.jpg");
+    height: 100vh;
+}
+
